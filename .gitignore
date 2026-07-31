@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+
+# n8n local state and exported credentials
+.n8n/
+credentials*.json
+
+# Private candidate documents and generated application data
+private/
+resumes/
+*.pdf
+*.doc
+*.docx
+applications*.csv
+applications*.xlsx
+
+# Common local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
